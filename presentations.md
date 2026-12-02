@@ -31,7 +31,8 @@ p {
 * Péter Király: Quality assessment of library catalogues with QA Catalogue. _WOLFcon_ 2026, September 1, Prague. [https://doi.org/10.5281/zenodo.22258017](https://doi.org/10.5281/zenodo.22258017)
 * Péter Király: Bibliographic data science. A model for collaboration between researchers and the library. _Focus on Open Science_, 2026 October 15, Budapest. [https://doi.org/10.5281/zenodo.23404929](https://doi.org/10.5281/zenodo.23404929).
 * Péter Király – András Kiséry: How to Find Translations in Library Catalogues? _Behind the records or how to prepare a digital database of translators and translations_ workshop, Austrian Centre for Digital Humanities (ACDH) of the Austrian Academy of Sciences (ÖAW). 2026 October 22, Vienna. [https://doi.org/10.5281/zenodo.23691979](https://doi.org/10.5281/zenodo.23691979).
-
+* Péter Király: Research Data Repositories. _Research Data Management & Data Carpentry Social Sciences Course_ at University of Götingen. 2026 December 1, online [https://doi.org/10.5281/zenodo.24740055](https://doi.org/10.5281/zenodo.24740055).
+* Doreen Chen – Péter Király: Exploring Library Catalogues as Data. Using Metadata to Ask New Questions. _AI and computational methods applied to library collections_ event organized by ArLiS (UK and Ireland Art Libraries Society). 2026 December 1, online.
 
 ## 2025
 
